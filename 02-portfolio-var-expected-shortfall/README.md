@@ -1,6 +1,6 @@
 # Portfolio VaR & Expected Shortfall: Seven-Model Comparison
 
-**Course:** FEN 442
+**Course:** FEN 442 · **Modelling:** Angelos Handouka (sole author of the Excel model)
 **File:** [`Portfolio_VaR_ES_Model.xlsx`](Portfolio_VaR_ES_Model.xlsx)
 
 ## Objective

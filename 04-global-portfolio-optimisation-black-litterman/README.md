@@ -1,6 +1,6 @@
 # Global Equity Portfolio Optimisation & Black-Litterman
 
-**Course:** Financial Modelling, final project
+**Course:** Financial Modelling, final project · **Modelling:** Angelos Handouka (sole author of the Excel model)
 **File:** [`Global_Portfolio_Optimisation_BL.xlsx`](Global_Portfolio_Optimisation_BL.xlsx)
 
 ## Objective

@@ -1,6 +1,6 @@
 # Dynamic Delta Hedging, DV01 Hedging & VaR
 
-**Type:** University course project
+**Type:** University course project · **Modelling:** Angelos Handouka (sole author of the Excel model)
 **File:** [`Delta_DV01_Hedging_and_VaR.xlsx`](Delta_DV01_Hedging_and_VaR.xlsx)
 
 ## Objective
